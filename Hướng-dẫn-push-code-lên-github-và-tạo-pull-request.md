@@ -32,4 +32,10 @@ Pull Request
 → Merge pull request
 → Confirm merge
 
+8. Các thành viên
+- Quay trở về nhánh main, kéo code nhánh chính để tránh conflict: git checkout main
+- kéo code: git pull
+
+*** Rồi làm gì quay lại bước 1 -> bước 8 xoay vòng
+
 Quy tắc: Không push trực tiếp vào main. Mọi thay đổi cần đi qua Branch → Pull Request → Review → Merge.
